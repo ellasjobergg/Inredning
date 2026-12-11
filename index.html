@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Casa Living – Inredning & Inspiration</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f4ef;
+    color: #39352f;
+}
+
+header {
+    background: #fff;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    letter-spacing: 3px;
+    color: #756451;
+}
+
+nav a {
+    text-decoration: none;
+    color: #39352f;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+.hero {
+    height: 550px;
+    background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)),
+    url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1600');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h2 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.button {
+    display: inline-block;
+    background: #756451;
+    color: white;
+    padding: 14px 30px;
+    text-decoration: none;
+    margin-top: 25px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin-bottom: 15px;
+    color: #756451;
+}
+
+.section > p {
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.product {
+    width: 280px;
+    background: white;
+    text-align: left;
+}
+
+.product img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.product h3 {
+    padding: 15px 15px 5px;
+    font-family: Georgia, serif;
+}
+
+.product p {
+    padding: 5px 15px 20px;
+    color: #777;
+    font-size: 14px;
+}
+
+.about {
+    background: #e9e2d8;
+    padding: 80px 15%;
+    text-align: center;
+}
+
+.about h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    line-height: 1.8;
+    color: #62594f;
+}
+
+footer {
+    background: #756451;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>CASA LIVING</h1>
+    <nav>
+        <a href="#hem">HEM</a>
+        <a href="#inspiration">INSPIRATION</a>
+        <a href="#produkter">PRODUKTER</a>
+        <a href="#om">OM OSS</a>
+    </nav>
+</header>
+
+<section class="hero" id="hem">
+    <div>
+        <h2>Skapa ditt drömhem</h2>
+        <p>Inspiration för ett hem med stil, värme och personlighet.</p>
+        <a href="#produkter" class="button">UTFORSKA INREDNING</a>
+    </div>
+</section>
+
+<section class="section" id="inspiration">
+    <h2>Inredning som inspirerar</h2>
+    <p>Hitta din stil och skapa ett hem att trivas i.</p>
+
+    <div class="products">
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600" alt="Vardagsrum">
+            <h3>Vardagsrum</h3>
+            <p>Mjuka textilier och harmoniska färger.</p>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600" alt="Sovrum">
+            <h3>Sovrum</h3>
+            <p>Skapa en lugn och avslappnande atmosfär.</p>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600" alt="Modern inredning">
+            <h3>Detaljer</h3>
+            <p>Små detaljer som gör stor skillnad.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="om">
+    <h2>Om Casa Living</h2>
+    <p>
+        Casa Living är en inspirationsplats för dig som älskar
+        inredning och design. Vi tror på tidlös estetik,
+        naturliga material och personliga detaljer.
+        Vårt mål är att inspirera dig att skapa ett hem
+        som speglar just din personlighet.
+    </p>
+</section>
+
+<section class="section" id="produkter">
+    <h2>Hitta din inredningsstil</h2>
+    <p>Det är detaljerna som skapar helheten.</p>
+    <a href="#inspiration" class="button">HITTA INSPIRATION</a>
+</section>
+
+<footer>
+    <p>© 2026 CASA LIVING | INREDNING & INSPIRATION</p>
+</footer>
+
+</body>
+</html>
